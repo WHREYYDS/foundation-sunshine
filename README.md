@@ -1,3 +1,11 @@
+> **本 Fork：Foundation Sunshine 基地版 Linux 非官方移植（开发者参考）。**
+>
+> 基于 [QiE2035/foundation-sunshine](https://github.com/QiE2035/foundation-sunshine)，上游为 [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) 与 Sunshine。原作者、贡献者及原始许可保留。此处不是官方发行，也不另立品牌。
+>
+> [RC135 Linux 源码参考及实际验证环境](https://github.com/WHREYYDS/foundation-sunshine/releases/tag/linux-rc135-reference)：Kubuntu 26.04 amd64 / KDE Plasma Wayland、Android Moonlight V+。发布附件是源码差分与构建参考，非可安装包；以下为保留的原项目说明（其中 Windows 特性不代表 Linux 移植全部实现）。
+
+---
+
 <div align="center">
 
 <img src="docs/poster.webp" width="800" alt="Foundation Sunshine">
